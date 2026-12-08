@@ -5,7 +5,16 @@
     <link>https://www.servimedia.es</link>
     <description>Todas las noticias públicas de Servimedia, incluidas las noticias de Empresas y Economía.</description>
     <language>es-ES</language>
-    <lastBuildDate>Mon, 07 Dec 2026 21:44:25 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 08 Dec 2026 07:34:33 +0000</lastBuildDate>
+    <item>
+      <title>Unos 635 millones de personas en el mundo viven con dolor lumbar, sobre todo mujeres</title>
+      <link>https://www.servimedia.es/noticias/635-millones-personas-mundo-viven-dolor-lumbar-sobre-todo-mujeres/1413713694</link>
+      <guid isPermaLink="true">https://www.servimedia.es/noticias/635-millones-personas-mundo-viven-dolor-lumbar-sobre-todo-mujeres/1413713694</guid>
+      <pubDate>Mon, 07 Dec 2026 23:30:02 +0000</pubDate>
+      <category>Salud</category>
+      <description>Alrededor de 635 millones de personas -principalmente mujeres- viven con dolor lumbar, que es la principal causa de discapacidad en el mundo.</description>
+      <enclosure url="https://www.servimedia.es/sites/default/files/noticias/img-servimedia-default.png" type="image/jpeg" />
+    </item>
     <item>
       <title>La mitad de los atolones sería inhabitable con medio metro de subida del mar</title>
       <link>https://www.servimedia.es/noticias/mitad-atolones-seria-inhabitable-medio-metro-subida-mar/1413713681</link>
@@ -5045,6 +5054,15 @@
       <category>Madrid</category>
       <description>La presidenta de la Comunidad de Madrid, Isabel Díaz Ayuso, reconoce en su libro ‘Íntimo’ que la pandemia de covid-19 fue “el mayor desafío contra la…</description>
       <enclosure url="https://www.servimedia.es/sites/default/files/noticias/img-servimedia-default.png" type="image/jpeg" />
+    </item>
+    <item>
+      <title>Carboneti une discapacidad y reguetón: “La esperanza tenía que salir de ahí” cuando la vida de su hermano cambió tras un accidente</title>
+      <link>https://www.servimedia.es/noticias/carboneti-une-discapacidad-regueton-esperanza-tenia-salir-ahi-cuando-vida-hermano-cambio-tras-accidente/1413712678</link>
+      <guid isPermaLink="true">https://www.servimedia.es/noticias/carboneti-une-discapacidad-regueton-esperanza-tenia-salir-ahi-cuando-vida-hermano-cambio-tras-accidente/1413712678</guid>
+      <pubDate>Wed, 02 Dec 2026 08:30:04 +0000</pubDate>
+      <category>Discapacidad</category>
+      <description>“La esperanza tenía que salir de ahí”. Así explica el artista valenciano Mario Carbó Escrivá, conocido como Carboneti, el impulso que le llevó a…</description>
+      <enclosure url="https://www.servimedia.es/sites/default/files/noticias/A/A1-1413712678-1.jpg" type="image/jpeg" />
     </item>
     <item>
       <title>Entra en vigor la prohibición de generar ‘deepfakes’ sexuales y pornografía infantil con inteligencia artificial</title>
@@ -13487,24 +13505,6 @@
       <category>Gestores administrativos</category>
       <description>El Consejo General de los Colegios de Gestores Administrativos de España (CGGA) ha hecho público el Barómetro CGGA de Competitividad del pequeño y…</description>
       <enclosure url="https://www.servimedia.es/sites/default/files/noticias/A/A1-1413693729-1.jpg" type="image/jpeg" />
-    </item>
-    <item>
-      <title>Tomar mucho azúcar se relaciona con menos memoria en la mediana edad</title>
-      <link>https://www.servimedia.es/noticias/tomar-mucho-azucar-relaciona-menos-memoria-mediana-edad/1413692807</link>
-      <guid isPermaLink="true">https://www.servimedia.es/noticias/tomar-mucho-azucar-relaciona-menos-memoria-mediana-edad/1413692807</guid>
-      <pubDate>Wed, 25 Nov 2026 10:01:50 +0000</pubDate>
-      <category>Salud</category>
-      <description>Los adultos jóvenes con un aumento progresivo de los niveles de glucosa en sangre en ayunas a lo largo de varias décadas tienen más probabilidades de…</description>
-      <enclosure url="https://www.servimedia.es/sites/default/files/noticias/img-servimedia-default.png" type="image/jpeg" />
-    </item>
-    <item>
-      <title>MicroBank se suma a la plataforma Vente a Vivir a un Pueblo</title>
-      <link>https://www.servimedia.es/noticias/microbank-suma-plataforma-vente-vivir-pueblo/1413693777</link>
-      <guid isPermaLink="true">https://www.servimedia.es/noticias/microbank-suma-plataforma-vente-vivir-pueblo/1413693777</guid>
-      <pubDate>Wed, 25 Nov 2026 10:00:30 +0000</pubDate>
-      <category>Reto demográfico</category>
-      <description>MicroBank, el banco social de CaixaBank, se ha aliado con la plataforma Vente a Vivir a un Pueblo, una iniciativa que ofrece información de 500…</description>
-      <enclosure url="https://www.servimedia.es/sites/default/files/noticias/img-servimedia-default.png" type="image/jpeg" />
     </item>
   </channel>
 </rss>
